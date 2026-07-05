@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Profile | Crusto</title>
+  <meta name="description" content="Crusto - Taste the Perfect Crust. Full responsive pizza restaurant frontend with menu, cart, checkout and reservations." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800;900&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+<header class="header glass">
+  <div class="container nav">
+    <a class="logo" href="index.html"><img src="assets/img/logo.svg" alt="Crusto logo"></a>
+    <nav class="nav-links"><a data-nav href="index.html">Home</a><a data-nav href="menu.html">Menu</a><a data-nav href="reservation.html">Reservation</a><a data-nav href="contact.html">Contact</a><a data-nav href="admin.html">Admin</a></nav>
+    <div class="search-mini"><span class="material-symbols-outlined">search</span><input aria-label="Search" placeholder="Search pizza..."></div>
+    <div class="nav-actions">
+      <button class="icon-btn" id="cartOpen" aria-label="Open cart"><span class="material-symbols-outlined">shopping_basket</span><span class="badge-count">0</span></button>
+      <a class="icon-btn" href="login.html" aria-label="Profile"><span class="material-symbols-outlined">account_circle</span></a>
+      <a class="btn btn-primary" href="menu.html">Order Now</a>
+      <button class="icon-btn hamburger" id="hamburger" aria-label="Menu"><span class="material-symbols-outlined">menu</span></button>
+    </div>
+  </div>
+  <div class="mobile-panel" id="mobilePanel"><a href="index.html">Home</a><a href="menu.html">Menu</a><a href="reservation.html">Reservation</a><a href="contact.html">Contact</a><a href="admin.html">Admin</a><button class="btn btn-primary" id="cartOpen2" style="width:100%;margin-top:10px">Open Cart</button></div>
+</header>
+<main><section class="page-hero"><div class="container"><div class="crumbs">Home / Profile</div><h1>My Profile</h1><p class="subtitle">Customer profile page with order history, reservation history, saved details and reviews.</p></div></section><section class="section-small"><div class="container profile-layout"><aside class="card profile-card"><div class="profile-avatar">A</div><h2 style="font-family:Poppins;margin-bottom:4px">Azeem</h2><p class="subtitle" style="margin:0 auto">azeem@example.com<br>+92 300 1234567</p><a class="btn btn-primary" style="margin-top:18px;width:100%" href="menu.html">Order Again</a></aside><div><div class="tabs"><button class="chip active" data-tab="orders">Order History</button><button class="chip" data-tab="reservations">Reservations</button><button class="chip" data-tab="addresses">Saved Address</button><button class="chip" data-tab="reviews">My Reviews</button></div><div class="card form-card tab-content active" id="orders"><h2>Order History</h2><div class="table-wrap"><table class="table"><thead><tr><th>Order</th><th>Total</th><th>Status</th><th>Date</th></tr></thead><tbody><tr><td>#CR-1048</td><td>$45.80</td><td><span class="status preparing">Preparing</span></td><td>Today</td></tr><tr><td>#CR-1032</td><td>$42.50</td><td><span class="status delivered">Delivered</span></td><td>Last week</td></tr></tbody></table></div></div><div class="card form-card tab-content" id="reservations"><h2>Upcoming Reservations</h2><div class="table-wrap"><table class="table"><thead><tr><th>Date</th><th>Time</th><th>Guests</th><th>Status</th></tr></thead><tbody><tr><td>2026-07-07</td><td>08:00 PM</td><td>4</td><td><span class="status confirmed">Confirmed</span></td></tr></tbody></table></div></div><div class="card form-card tab-content" id="addresses"><h2>Saved Addresses</h2><p>Main Boulevard, Lahore, Pakistan</p><button class="btn btn-soft">Edit Address</button></div><div class="card form-card tab-content" id="reviews"><h2>My Reviews</h2><p>★★★★★ “Crusto has the perfect crust and a clean ordering experience.”</p></div></div></div></section></main><div class="overlay" id="overlay"></div>
+<aside class="cart-drawer" id="cartDrawer">
+  <div style="display:flex;align-items:center;justify-content:space-between;gap:14px;margin-bottom:18px"><h2 style="font-family:Poppins;margin:0">My Order</h2><button class="close-btn" id="drawerClose">×</button></div>
+  <div class="cart-items"></div>
+  <div class="cart-summary" style="margin-top:20px"></div>
+  <div style="display:flex;gap:10px;margin-top:16px"><input class="input" id="couponInput" placeholder="Coupon code"><button class="btn btn-soft" id="couponBtn">Apply</button></div>
+  <a class="btn btn-primary" style="width:100%;margin-top:18px" href="checkout.html">Checkout</a>
+</aside>
+<a class="whatsapp" href="https://wa.me/923001234567?text=Hi%20Crusto,%20I%20want%20to%20place%20an%20order." target="_blank" aria-label="WhatsApp">☎</a>
+<div class="toast"></div>
+<footer class="footer">
+  <div class="container footer-grid">
+    <div><a class="logo" href="index.html"><img src="assets/img/logo.svg" alt="Crusto logo" style="filter:brightness(0) invert(1);width:150px"></a><p style="color:#cbd5e1;max-width:360px">Taste the Perfect Crust with fresh pizzas, fast ordering, table reservations and premium restaurant service.</p></div>
+    <div><h4>Explore</h4><a href="menu.html">Menu</a><a href="reservation.html">Book Table</a><a href="contact.html">Contact</a></div>
+    <div><h4>Support</h4><a href="profile.html">My Profile</a><a href="checkout.html">Checkout</a><a href="admin.html">Admin</a></div>
+    <div><h4>Opening Hours</h4><p style="color:#cbd5e1">Mon - Sun<br>11:00 AM - 12:00 AM</p><p style="color:#cbd5e1">Lahore, Pakistan</p></div>
+  </div>
+  <div class="container" style="border-top:1px solid rgba(255,255,255,.12);margin-top:32px;padding-top:22px;color:#94a3b8">© 2026 Crusto. Frontend UI built from the provided Stitch design reference.</div>
+</footer>
+<script src="assets/js/data.js"></script>
+<script src="assets/js/main.js"></script>
+</body></html>
